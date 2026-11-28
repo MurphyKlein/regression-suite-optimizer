@@ -1,0 +1,33 @@
+{
+  "changed_functions": [
+    "f1",
+    "f2",
+    "f3"
+  ],
+  "tests": [
+    {
+      "name": "test_1",
+      "covers": [
+        "f1",
+        "f2"
+      ],
+      "cost": 5
+    },
+    {
+      "name": "test_2",
+      "covers": [
+        "f2",
+        "f3"
+      ],
+      "cost": 3
+    },
+    {
+      "name": "test_3",
+      "covers": [
+        "f1",
+        "f3"
+      ],
+      "cost": 4
+    }
+  ]
+}
