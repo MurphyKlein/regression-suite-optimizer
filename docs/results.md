@@ -69,3 +69,7 @@ Greedy is cheapest on four of these six particular instances; ratio is cheapest 
 - Branch and bound gives major speedups on these small random instances without sacrificing exactness.
 - There is an empirical runtime/quality tradeoff, and heuristic rankings depend on the instance.
 - The project still needs independent quality sweeps, more random seeds, uncertainty reporting, and final report/presentation. See [experiments.md](experiments.md). Hardware, Python version and raw per-repeat timing logs were not available in the uploaded data; record these for future runs.
+
+## Expanded experiment status
+
+The independent runtime and exact-quality sweeps, additional seeds, metadata and mean-gap plots have now been implemented (see [experiments.md](experiments.md#expanded-experiments-new)). Expanded measurements have not yet been run or uploaded; the tables above remain the baseline.

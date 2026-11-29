@@ -72,3 +72,30 @@ All runtime plots use log-log axes; polynomial scaling t ~ N^p appears approxima
 ## Limitations and planned extensions
 
 The singleton profile isolates worst-case behavior of this greedy implementation but contains no choice of solution. It cannot distinguish quality. Both reverse deletion variants have the same asymptotic complexity. Finite timing measurements do not prove worst-case complexity; CPU, Python version and system load affect them. The exact experiment varies T and F together, so it cannot identify their independent effects on quality. Three seeds per exact size are preliminary; the quick run has only one seed. Median gaps can conceal outliers. Future work: independent T and F sweeps with known exact optima where feasible, more seeds (e.g. 30), mean gap and uncertainty/error bars, larger random runtime sweeps, record environment and run parameters. These experiments have not yet been implemented or run as of this documentation snapshot.
+
+## Expanded experiments (new)
+
+Run from the repository root with the virtual environment active:
+
+    python3 -m experiments.run_expanded
+
+This creates a separate results/expanded/ directory, preserving existing baseline files. Independent runtime sweeps use five seeds and three repeats by default. Quality and exact-search sweeps use 30 seeds and one timed run per seed; the larger seed count targets solution-quality variability rather than precise microbenchmark timing. Use --only tests, functions, quality_tests, quality_functions, exact, or structure to run one group. Use --no-plots to avoid requiring matplotlib during computation. Existing expanded CSVs are protected unless --overwrite is supplied; after an interrupted run, rerun only the affected group with --overwrite.
+
+| Group | Vary | Fixed | Algorithms |
+|---|---|---|---|
+| tests | T=250,500,1000,2000,4000,8000,16000 | F=200, density=.1 | three heuristics |
+| functions | F=same sizes | T=1000, density=.05 | three heuristics |
+| quality_tests | T=6,8,10,12,14,16,18 | F=8, density=.3 | all five |
+| quality_functions | F=3,5,8,12,16,24,32 | T=14, density=.3 | all five |
+| exact | T=6,10,14,16,18 | F=max(3,floor(T/2)), density=.3 | all five |
+| structure | density=.02,.1,.5; spread=1,10,100 | T=500,F=200 | three heuristics |
+
+All size sweeps use cost spread 10. Exact quality sweeps use independent exhaustive enumeration as the reference and check branch and bound against it. The existing singleton stress experiment need not be rerun. Each CSV has a matching metadata JSON recording Python/platform, repeat and seed counts, and completion status. Coverage incidences and number of relevant tests are also recorded. Compare exact-search times with awareness that preprocessing can discard empty tests.
+
+New mean-gap plots show mean per-instance percentage optimality gap and ±1 standard error across seeds (sample SD divided by sqrt(n)); these bars are not confidence intervals. Exact solutions have zero gap up to numerical precision. Existing median plots remain available. Focus on tests/functions runtime plots and quality_tests/quality_functions mean_gap plots for independent size effects. Exact comparisons remain small because enumeration is exponential.
+
+For a lightweight smoke run without disturbing full results:
+
+    python3 -m experiments.run_expanded --runtime-seeds 1 --quality-seeds 1 --runtime-repeats 1 --output results/expanded_smoke --only quality_functions
+
+The default expanded suite can be computationally substantial. Run on the same machine and interpreter for comparable timings. These configurations are newly added; no expanded measurements are claimed yet.

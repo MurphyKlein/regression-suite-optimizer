@@ -3,7 +3,8 @@ import argparse
 import csv
 from collections import defaultdict
 from pathlib import Path
-from statistics import median
+from statistics import median, mean, stdev
+from math import sqrt
 
 
 def plot_results(input_path, output_dir):
@@ -14,11 +15,11 @@ def plot_results(input_path, output_dir):
         rows = list(csv.DictReader(f))
     output = Path(output_dir)
     output.mkdir(parents=True, exist_ok=True)
-    for scenario in ("tests", "functions", "singleton", "exact"):
+    for scenario in ("tests", "functions", "singleton", "exact", "quality_tests", "quality_functions"):
         subset = [r for r in rows if r["scenario"] == scenario]
         if not subset:
             continue
-        axis = "functions" if scenario == "functions" else "tests"
+        axis = "functions" if scenario in ("functions", "quality_functions") else "tests"
         for metric, ylabel, log in (
                 ("median_seconds", "Selection runtime (seconds)", True),
                 ("solution_cost", "Selected test execution cost", False),
@@ -43,6 +44,27 @@ def plot_results(input_path, output_dir):
             ax.legend()
             fig.tight_layout()
             fig.savefig(output / f"{scenario}_{metric}.png", dpi=160)
+            plt.close(fig)
+        # Keep the original median plots, and add mean gap with standard errors.
+        gaps = defaultdict(list)
+        for r in subset:
+            if r["optimality_gap_percent"] != "":
+                gaps[r["algorithm"], int(r[axis])].append(float(r["optimality_gap_percent"]))
+        if gaps:
+            fig, ax = plt.subplots(figsize=(8, 5))
+            for name in sorted({k[0] for k in gaps}):
+                xs = sorted(k[1] for k in gaps if k[0] == name)
+                ys = [mean(gaps[name, x]) for x in xs]
+                es = [stdev(gaps[name, x])/sqrt(len(gaps[name, x]))
+                      if len(gaps[name, x]) > 1 else 0 for x in xs]
+                ax.errorbar(xs, ys, yerr=es, marker="o", capsize=3, label=name)
+            ax.set_xlabel("Number of " + axis)
+            ax.set_ylabel("Mean optimality gap (%)")
+            ax.set_title(scenario.replace("_", " ").capitalize() + " (±1 standard error)")
+            ax.grid(True, alpha=.25)
+            ax.legend()
+            fig.tight_layout()
+            fig.savefig(output / f"{scenario}_mean_gap.png", dpi=160)
             plt.close(fig)
     subset = [r for r in rows if r["scenario"] == "structure"]
     if subset:

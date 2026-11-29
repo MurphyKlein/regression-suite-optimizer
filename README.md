@@ -73,3 +73,7 @@ Existing preliminary findings are summarized in [docs/results.md](docs/results.m
 - data/: sample input
 - docs/: detailed algorithms, experiments, and preliminary findings
 - results/: uploaded baseline CSVs and plots; new generated outputs are ignored by default
+
+## Expanded experiments
+
+Run `python3 -m experiments.run_expanded` to generate independent large runtime sweeps and 30-seed exact-quality sweeps in `results/expanded/`, with separate plots and run metadata. Existing baseline outputs are preserved. See [expanded experiment instructions](docs/experiments.md#expanded-experiments-new) for details and individual run options.
