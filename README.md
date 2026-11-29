@@ -2,9 +2,17 @@
 
 Group project for CS 5820. Select a minimum-cost subset of regression tests covering all coverable changed functions (weighted set cover). Uncoverable functions are reported separately. Coverage is not a guarantee of finding every regression.
 
+## Project documentation
+
+Start here for a self-contained handoff:
+
+- [Algorithm design, pseudocode and proofs](docs/algorithms.md)
+- [Experimental methodology and graph guide](docs/experiments.md)
+- [Measured results and interpretation](docs/results.md)
+
 ## Setup and usage
 
-Python 3.10+; no external dependencies for optimization, generation, benchmarking, or unit tests. Optional plotting: `python3 -m pip install -r requirements.txt`.
+Python 3.10+; no external dependencies for optimization, generation, benchmarking, or unit tests. Optional plotting: create and activate a virtual environment (`python3 -m venv .venv` then `source .venv/bin/activate`) before running `python3 -m pip install -r requirements.txt`.
 
 Run from repository root:
 
@@ -53,7 +61,7 @@ The large preset sweeps 250 to 16,000 tests or functions, separately varying T w
 
 Each instance is shared across algorithms. Generation and validation are outside timed intervals; input preparation and algorithm execution are included. Timings use perf_counter and the median of repeats; seeds control independent instances. CSV rows include time, selected cost, count, savings relative to all tests, true optimality gap when exact enumeration runs, and gap to the best heuristic otherwise. The latter is NOT an optimality gap. Plots aggregate seed medians; inspect log-log runtime slopes, but finite measurements do not prove asymptotic complexity. Both reverse-deletion variants share the same theoretical complexity; solution quality is likely a more informative comparison between them.
 
-No empirical findings are assumed before running the benchmarks. Record hardware, Python version, repeat counts, seeds, and observed results for the report.
+Existing preliminary findings are summarized in [docs/results.md](docs/results.md). Record hardware, Python version, repeat counts, seeds, and observed results for the report.
 
 ## Layout
 
@@ -63,4 +71,5 @@ No empirical findings are assumed before running the benchmarks. Record hardware
 - experiments/: generation, timing, and plotting
 - tests/: unit tests, counterexamples, and independent exhaustive oracle
 - data/: sample input
-- results/: generated outputs (local, not committed)
+- docs/: detailed algorithms, experiments, and preliminary findings
+- results/: uploaded baseline CSVs and plots; new generated outputs are ignored by default
