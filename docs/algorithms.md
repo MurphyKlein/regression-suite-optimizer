@@ -111,3 +111,7 @@ Worst-case tree has O(2^T) nodes. Maintaining sets and selected tuples costs O(F
 ## Verification
 
 [Unit tests](../tests/test_algorithms.py) include independent exhaustive oracle checks, 200 randomized small instances, edge cases and the counterexamples above. Run from repository root with python3 -m unittest discover -s tests -v. See [experiments](experiments.md) and [measured results](results.md) for empirical comparisons. Proofs establish properties under their assumptions; empirical tests do not replace proofs.
+
+### Verified test run
+
+The permanent unit test suite was executed against source files retrieved from commit `2f3cb0926abbc4507448c5fb3715379202fc0bab`. The test file and all imported project Python files matched their GitHub blob hashes. Python 3.13.5 reported six test methods passed, zero errors and zero failures, in 0.145 seconds. The 200 randomized cases exercise all five solvers (1,000 solver calls in those cases alone); additional deterministic cases cover edge conditions, counterexamples, and validation. No algorithm or test changes were required. This run does not independently verify every possible input or all CLI/plotting paths.

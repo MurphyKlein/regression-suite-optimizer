@@ -61,7 +61,7 @@ The large preset sweeps 250 to 16,000 tests or functions, separately varying T w
 
 Each instance is shared across algorithms. Generation and validation are outside timed intervals; input preparation and algorithm execution are included. Timings use perf_counter and the median of repeats; seeds control independent instances. CSV rows include time, selected cost, count, savings relative to all tests, true optimality gap when exact enumeration runs, and gap to the best heuristic otherwise. The latter is NOT an optimality gap. Plots aggregate seed medians; inspect log-log runtime slopes, but finite measurements do not prove asymptotic complexity. Both reverse-deletion variants share the same theoretical complexity; solution quality is likely a more informative comparison between them.
 
-Existing preliminary findings are summarized in [docs/results.md](docs/results.md). Record hardware, Python version, repeat counts, seeds, and observed results for the report.
+Baseline and expanded findings are summarized in [docs/results.md](docs/results.md), including measured scaling, optimality gaps, and limitations. All six expanded experiment groups are complete. The uploaded metadata records the benchmark Python version, platform, seeds, and repeat counts.
 
 ## Layout
 
@@ -71,8 +71,12 @@ Existing preliminary findings are summarized in [docs/results.md](docs/results.m
 - experiments/: generation, timing, and plotting
 - tests/: unit tests, counterexamples, and independent exhaustive oracle
 - data/: sample input
-- docs/: detailed algorithms, experiments, and preliminary findings
-- results/: uploaded baseline CSVs and plots; new generated outputs are ignored by default
+- docs/: detailed algorithms, experiments, and measured findings
+- results/: uploaded baseline and expanded CSVs, plots, and expanded-run metadata; new generated outputs are ignored by default
+
+## Correctness verification
+
+The permanent suite passed all six test methods (including 200 randomized instances evaluated with all five algorithms) on Python 3.13.5. The tested source files were verified against GitHub blob hashes at commit `2f3cb0926abbc4507448c5fb3715379202fc0bab`. Run `python3 -m unittest discover -s tests -v` to reproduce. Passing tests are empirical verification, not a substitute for the mathematical correctness proofs.
 
 ## Expanded experiments
 
