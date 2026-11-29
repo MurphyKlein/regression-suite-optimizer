@@ -1,0 +1,13 @@
+{
+  "preset": "expanded",
+  "only": "tests",
+  "repeats": 3,
+  "seeds": 5,
+  "python": "3.13.7 (main, Aug 14 2025, 11:12:11) [Clang 17.0.0 (clang-1700.0.13.3)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "processor": "arm",
+  "started_utc": "2026-11-29T00:18:14.554554+00:00",
+  "completed": true,
+  "finished_utc": "2026-11-29T00:18:25.036341+00:00"
+}
