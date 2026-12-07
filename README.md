@@ -9,6 +9,7 @@ Start here for a self-contained handoff:
 - [Algorithm design, pseudocode and proofs](docs/algorithms.md)
 - [Experimental methodology and graph guide](docs/experiments.md)
 - [Measured results and interpretation](docs/results.md)
+- [Real-world NetworkX evaluation and reproduction instructions](docs/real_world.md)
 
 ## Setup and usage
 
@@ -81,3 +82,33 @@ The permanent suite passed all six test methods (including 200 randomized instan
 ## Expanded experiments
 
 Run `python3 -m experiments.run_expanded` to generate independent large runtime sweeps and 30-seed exact-quality sweeps in `results/expanded/`, with separate plots and run metadata. Existing baseline outputs are preserved. See [expanded experiment instructions](docs/experiments.md#expanded-experiments-new) for details and individual run options.
+
+## Real-world evaluation
+
+The existing optimizer was also evaluated on NetworkX 3.6.1 using its official weighted shortest-path tests. All 57 tests passed before optimization. The full scenario uses 57 tests and 13 hypothetical changed functions; the small scenario uses 8 tests and 3 hypothetical changed functions. Function coverage is collected from a profiled pytest call-phase run. Test costs are the median call-phase wall times from five separate unprofiled runs. The original optimizer CLI is used for all selections; no algorithm implementations are replaced.
+
+| Algorithm | Full selected tests | Full cost savings | Small selected tests | Small optimality gap |
+|---|---:|---:|---:|---:|
+| Greedy addition | 8 | 94.05% | 2 | 24.96% |
+| Reverse deletion by absolute cost | 7 | 94.70% | 2 | 24.96% |
+| Reverse deletion by cost per function | 5 | 92.83% | 1 | 0% |
+| Brute force | — | — | 1 | 0% |
+| Branch and bound | — | — | 1 | 0% |
+
+All selections covered every specified target function. The full-scenario heuristics also reduced aggregate test cost by 67.60–76.05% relative to the 31 relevant tests, rather than only relative to the entire 57-test module. Exact methods were restricted to the small scenario. These savings refer to the sum of measured per-test costs, not end-to-end pytest runtime.
+
+A controlled mutation in a temporary copy of `multi_source_dijkstra` caused six failures in the full module and two in the small suite. For the small-scenario selections, Reverse Ratio and both exact methods detected the defect, while Greedy and Reverse Absolute did not. This illustrates that complete function coverage does not guarantee regression detection. The result is specific to one mutation and the measured test costs; it does not establish a general ranking of fault-detection effectiveness.
+
+Reproduce from the repository root using Python 3.13.2 (the recorded run used this version on Windows with pytest 9.2.0). In a virtual environment as described under Setup and usage, run:
+
+```bash
+python -m pip install -r requirements-real-world.txt
+python experiments/real_world_networkx.py --output results/real_world_reproduction --repeats 5
+python experiments/run_real_world_optimizer.py --data-dir results/real_world_reproduction
+python experiments/real_world_mutation.py --data-dir results/real_world_reproduction
+python -m experiments.plot_real_world --input results/real_world_reproduction
+```
+
+On Windows, activate the environment with `.\.venv\Scripts\Activate.ps1`, or use `.\.venv\Scripts\python.exe` in place of `python`. On systems where the interpreter is named `python3`, use that command when it refers to the intended environment.
+
+The recorded results, metadata, optimizer outputs, summary CSVs and plots are stored in `results/real_world_local/`. The separate reproduction directory preserves these results; new timings and selected subsets may vary. The mutation script does not modify the installed NetworkX package. See [real-world experiment methodology, results and limitations](docs/real_world.md) for details.
