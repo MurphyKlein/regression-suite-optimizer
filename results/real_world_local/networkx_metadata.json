@@ -1,0 +1,418 @@
+{
+  "change_scenario": "hypothetical changed function lists, not a historical diff",
+  "cost": "median unprofiled pytest call hook wall time in seconds; excludes setup, teardown and collection; includes call-hook overhead",
+  "coverage": "actual Python function entry during pytest call phase; no setup/teardown; coverage from one profiled passing run",
+  "full_count": 57,
+  "networkx": "3.6.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "pytest": "9.2.0",
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "raw_call_ns": {
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_4_cycle": [
+      250500,
+      204800,
+      189300,
+      179700,
+      191900
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_absent_source_bellman_ford": [
+      214000,
+      238400,
+      205200,
+      198900,
+      195800
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_absent_source_goldberg_radzik": [
+      116600,
+      149000,
+      187200,
+      112100,
+      109800
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_find_negative_cycle_longer_cycle": [
+      217100,
+      230800,
+      228300,
+      207800,
+      216500
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_find_negative_cycle_no_cycle": [
+      143300,
+      186900,
+      127100,
+      134700,
+      130000
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_find_negative_cycle_single_edge": [
+      105700,
+      127800,
+      109900,
+      97900,
+      100800
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_multigraph": [
+      822000,
+      647700,
+      870000,
+      569900,
+      595000
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_negative_cycle": [
+      1647100,
+      1717200,
+      1803700,
+      1848100,
+      1830800
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_negative_cycle_consistency": [
+      13287300,
+      12189800,
+      11370900,
+      11273100,
+      11835600
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_negative_cycle_heuristic": [
+      469500,
+      379100,
+      223400,
+      230600,
+      229200
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_negative_weight": [
+      278600,
+      451500,
+      234500,
+      243600,
+      249200
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_negative_weight_bf_path": [
+      144800,
+      298300,
+      133000,
+      180700,
+      133300
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_not_connected": [
+      503700,
+      542100,
+      477200,
+      562600,
+      473400
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_others": [
+      316700,
+      461100,
+      345400,
+      433800,
+      295600
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_path_graph": [
+      323800,
+      343700,
+      380700,
+      305800,
+      402400
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_single_node_graph": [
+      182800,
+      144300,
+      123600,
+      227900,
+      134500
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_skip_visited_unweighted": [
+      162600,
+      181000,
+      161800,
+      161400,
+      316900
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_zero_cycle": [
+      271800,
+      413900,
+      238600,
+      240700,
+      249000
+    ],
+    "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_zero_cycle_smoke": [
+      153300,
+      202700,
+      209000,
+      149700,
+      152800
+    ],
+    "test_weighted.py::TestDijkstraPathLength::test_weight_function": [
+      139200,
+      127100,
+      111500,
+      102700,
+      104200
+    ],
+    "test_weighted.py::TestJohnsonAlgorithm::test_graphs": [
+      793100,
+      736900,
+      715000,
+      705400,
+      714900
+    ],
+    "test_weighted.py::TestJohnsonAlgorithm::test_negative_cycle": [
+      192200,
+      268400,
+      170700,
+      178700,
+      175100
+    ],
+    "test_weighted.py::TestJohnsonAlgorithm::test_negative_weights": [
+      160500,
+      275600,
+      153700,
+      146400,
+      145000
+    ],
+    "test_weighted.py::TestJohnsonAlgorithm::test_partially_weighted_graph_with_negative_edges": [
+      278800,
+      450900,
+      257300,
+      257900,
+      262300
+    ],
+    "test_weighted.py::TestJohnsonAlgorithm::test_single_node_graph": [
+      112100,
+      138000,
+      99100,
+      100600,
+      110700
+    ],
+    "test_weighted.py::TestJohnsonAlgorithm::test_unweighted_graph": [
+      209200,
+      212800,
+      194100,
+      198100,
+      186600
+    ],
+    "test_weighted.py::TestMultiSourceDijkstra::test_absent_source[multi_source_dijkstra]": [
+      122200,
+      125200,
+      114800,
+      107400,
+      114800
+    ],
+    "test_weighted.py::TestMultiSourceDijkstra::test_absent_source[multi_source_dijkstra_path]": [
+      139100,
+      138400,
+      116800,
+      120400,
+      118400
+    ],
+    "test_weighted.py::TestMultiSourceDijkstra::test_absent_source[multi_source_dijkstra_path_length]": [
+      118200,
+      128300,
+      122800,
+      116900,
+      114800
+    ],
+    "test_weighted.py::TestMultiSourceDijkstra::test_no_sources": [
+      175000,
+      120100,
+      89000,
+      142900,
+      88200
+    ],
+    "test_weighted.py::TestMultiSourceDijkstra::test_path_length_no_sources": [
+      101600,
+      81900,
+      79000,
+      82100,
+      85000
+    ],
+    "test_weighted.py::TestMultiSourceDijkstra::test_path_no_sources": [
+      101700,
+      95200,
+      87100,
+      91600,
+      82500
+    ],
+    "test_weighted.py::TestMultiSourceDijkstra::test_simple_paths": [
+      140800,
+      131700,
+      121800,
+      139000,
+      173500
+    ],
+    "test_weighted.py::TestMultiSourceDijkstra::test_two_sources": [
+      123900,
+      142000,
+      106700,
+      104500,
+      105300
+    ],
+    "test_weighted.py::TestWeightedPath::test_absent_source[dijkstra_path]": [
+      133600,
+      176500,
+      143600,
+      131100,
+      127600
+    ],
+    "test_weighted.py::TestWeightedPath::test_absent_source[dijkstra_path_length]": [
+      119300,
+      119800,
+      137500,
+      119300,
+      114600
+    ],
+    "test_weighted.py::TestWeightedPath::test_absent_source[dijkstra_predecessor_and_distance]": [
+      125000,
+      135800,
+      112800,
+      112700,
+      109300
+    ],
+    "test_weighted.py::TestWeightedPath::test_absent_source[single_source_dijkstra]": [
+      181500,
+      135600,
+      119300,
+      126200,
+      117000
+    ],
+    "test_weighted.py::TestWeightedPath::test_absent_source[single_source_dijkstra_path]": [
+      128400,
+      138000,
+      122500,
+      132500,
+      138100
+    ],
+    "test_weighted.py::TestWeightedPath::test_absent_source[single_source_dijkstra_path_length]": [
+      118700,
+      168100,
+      161800,
+      127200,
+      118600
+    ],
+    "test_weighted.py::TestWeightedPath::test_all_pairs_dijkstra": [
+      443900,
+      613600,
+      296700,
+      307800,
+      289500
+    ],
+    "test_weighted.py::TestWeightedPath::test_all_pairs_dijkstra_path": [
+      340000,
+      325300,
+      330300,
+      324700,
+      327700
+    ],
+    "test_weighted.py::TestWeightedPath::test_all_pairs_dijkstra_path_length": [
+      293500,
+      293300,
+      239700,
+      244400,
+      241500
+    ],
+    "test_weighted.py::TestWeightedPath::test_bidirectional_dijkstra": [
+      421700,
+      305300,
+      291900,
+      293300,
+      289500
+    ],
+    "test_weighted.py::TestWeightedPath::test_bidirectional_dijkstra_multigraph": [
+      105100,
+      129900,
+      118600,
+      90400,
+      99700
+    ],
+    "test_weighted.py::TestWeightedPath::test_bidirectional_dijkstra_no_path": [
+      132200,
+      147200,
+      125400,
+      115900,
+      120900
+    ],
+    "test_weighted.py::TestWeightedPath::test_dijkstra": [
+      691800,
+      558400,
+      548800,
+      552100,
+      537300
+    ],
+    "test_weighted.py::TestWeightedPath::test_dijkstra_pred_distance_multigraph": [
+      96700,
+      94000,
+      91400,
+      100100,
+      174300
+    ],
+    "test_weighted.py::TestWeightedPath::test_dijkstra_predecessor1": [
+      117500,
+      115900,
+      111000,
+      104500,
+      198200
+    ],
+    "test_weighted.py::TestWeightedPath::test_dijkstra_predecessor2": [
+      122900,
+      122800,
+      114600,
+      112800,
+      306700
+    ],
+    "test_weighted.py::TestWeightedPath::test_dijkstra_predecessor3": [
+      131300,
+      127800,
+      119100,
+      164600,
+      128300
+    ],
+    "test_weighted.py::TestWeightedPath::test_negative_edge_cycle": [
+      626000,
+      359400,
+      474800,
+      354000,
+      362500
+    ],
+    "test_weighted.py::TestWeightedPath::test_negative_edge_cycle_custom_weight_key": [
+      171000,
+      140500,
+      246700,
+      125900,
+      130800
+    ],
+    "test_weighted.py::TestWeightedPath::test_negative_edge_cycle_empty": [
+      91400,
+      82300,
+      87700,
+      75300,
+      93400
+    ],
+    "test_weighted.py::TestWeightedPath::test_single_source_dijkstra_path_length": [
+      114400,
+      114600,
+      105200,
+      102600,
+      188600
+    ],
+    "test_weighted.py::TestWeightedPath::test_weight_function": [
+      197500,
+      140500,
+      130000,
+      130800,
+      132400
+    ],
+    "test_weighted.py::TestWeightedPath::test_weight_functions": [
+      601200,
+      548700,
+      631200,
+      594000,
+      631200
+    ]
+  },
+  "repeats": 5,
+  "small_count": 8,
+  "source_module": "networkx/algorithms/shortest_paths/weighted.py",
+  "source_sha256": "3e9840a7b3e637daa95b390bb9d78f21582fc9287f4860e2e4685d40de62b9f9",
+  "test_module": "networkx/algorithms/shortest_paths/tests/test_weighted.py",
+  "test_sha256": "77332db3b63598c52ecf8cc4cf869d12a6143685e2f4131ffa8cb343404c1b7b",
+  "upstream": "https://github.com/networkx/networkx/tree/networkx-3.6.1"
+}

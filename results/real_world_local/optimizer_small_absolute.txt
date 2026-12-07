@@ -1,0 +1,11 @@
+{
+  "absolute": {
+    "selected_tests": [
+      "test_weighted.py::TestMultiSourceDijkstra::test_path_no_sources",
+      "test_weighted.py::TestMultiSourceDijkstra::test_path_length_no_sources"
+    ],
+    "total_cost": 0.0001737,
+    "uncovered_functions": []
+  }
+}
+
