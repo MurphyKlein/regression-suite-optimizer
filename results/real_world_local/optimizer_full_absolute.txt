@@ -1,0 +1,16 @@
+{
+  "absolute": {
+    "selected_tests": [
+      "test_weighted.py::TestWeightedPath::test_all_pairs_dijkstra_path",
+      "test_weighted.py::TestWeightedPath::test_all_pairs_dijkstra",
+      "test_weighted.py::TestWeightedPath::test_all_pairs_dijkstra_path_length",
+      "test_weighted.py::TestWeightedPath::test_absent_source[dijkstra_path]",
+      "test_weighted.py::TestDijkstraPathLength::test_weight_function",
+      "test_weighted.py::TestWeightedPath::test_bidirectional_dijkstra_multigraph",
+      "test_weighted.py::TestWeightedPath::test_dijkstra_pred_distance_multigraph"
+    ],
+    "total_cost": 0.0013268,
+    "uncovered_functions": []
+  }
+}
+

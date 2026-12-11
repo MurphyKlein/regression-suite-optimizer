@@ -1,0 +1,131 @@
+{
+  "networkx_version": "3.6.1",
+  "python_version": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "modified_function": "multi_source_dijkstra",
+  "original": "return (dist, paths)",
+  "mutation": "return (dist, {node: path[:-1] for node, path in paths.items()})",
+  "note": "One artificial defect in a temporary source copy; selection is from the unmodified baseline.",
+  "suites": {
+    "full_module": {
+      "baseline": {
+        "executed": 57,
+        "passed": 57,
+        "failed": 0,
+        "failed_tests": []
+      },
+      "mutated": {
+        "executed": 57,
+        "passed": 51,
+        "failed": 6,
+        "failed_tests": [
+          "networkx.algorithms.shortest_paths.tests.test_weighted.TestWeightedPath::test_dijkstra",
+          "networkx.algorithms.shortest_paths.tests.test_weighted.TestWeightedPath::test_bidirectional_dijkstra",
+          "networkx.algorithms.shortest_paths.tests.test_weighted.TestWeightedPath::test_all_pairs_dijkstra_path",
+          "networkx.algorithms.shortest_paths.tests.test_weighted.TestWeightedPath::test_all_pairs_dijkstra",
+          "networkx.algorithms.shortest_paths.tests.test_weighted.TestMultiSourceDijkstra::test_two_sources",
+          "networkx.algorithms.shortest_paths.tests.test_weighted.TestMultiSourceDijkstra::test_simple_paths"
+        ]
+      },
+      "detected_mutation": true
+    },
+    "small_all": {
+      "baseline": {
+        "executed": 8,
+        "passed": 8,
+        "failed": 0,
+        "failed_tests": []
+      },
+      "mutated": {
+        "executed": 8,
+        "passed": 6,
+        "failed": 2,
+        "failed_tests": [
+          "networkx.algorithms.shortest_paths.tests.test_weighted.TestMultiSourceDijkstra::test_simple_paths",
+          "networkx.algorithms.shortest_paths.tests.test_weighted.TestMultiSourceDijkstra::test_two_sources"
+        ]
+      },
+      "detected_mutation": true
+    },
+    "greedy": {
+      "baseline": {
+        "executed": 2,
+        "passed": 2,
+        "failed": 0,
+        "failed_tests": []
+      },
+      "mutated": {
+        "executed": 2,
+        "passed": 2,
+        "failed": 0,
+        "failed_tests": []
+      },
+      "detected_mutation": false
+    },
+    "absolute": {
+      "baseline": {
+        "executed": 2,
+        "passed": 2,
+        "failed": 0,
+        "failed_tests": []
+      },
+      "mutated": {
+        "executed": 2,
+        "passed": 2,
+        "failed": 0,
+        "failed_tests": []
+      },
+      "detected_mutation": false
+    },
+    "ratio": {
+      "baseline": {
+        "executed": 1,
+        "passed": 1,
+        "failed": 0,
+        "failed_tests": []
+      },
+      "mutated": {
+        "executed": 1,
+        "passed": 0,
+        "failed": 1,
+        "failed_tests": [
+          "networkx.algorithms.shortest_paths.tests.test_weighted.TestMultiSourceDijkstra::test_simple_paths"
+        ]
+      },
+      "detected_mutation": true
+    },
+    "brute-force": {
+      "baseline": {
+        "executed": 1,
+        "passed": 1,
+        "failed": 0,
+        "failed_tests": []
+      },
+      "mutated": {
+        "executed": 1,
+        "passed": 0,
+        "failed": 1,
+        "failed_tests": [
+          "networkx.algorithms.shortest_paths.tests.test_weighted.TestMultiSourceDijkstra::test_simple_paths"
+        ]
+      },
+      "detected_mutation": true
+    },
+    "branch-and-bound": {
+      "baseline": {
+        "executed": 1,
+        "passed": 1,
+        "failed": 0,
+        "failed_tests": []
+      },
+      "mutated": {
+        "executed": 1,
+        "passed": 0,
+        "failed": 1,
+        "failed_tests": [
+          "networkx.algorithms.shortest_paths.tests.test_weighted.TestMultiSourceDijkstra::test_simple_paths"
+        ]
+      },
+      "detected_mutation": true
+    }
+  }
+}

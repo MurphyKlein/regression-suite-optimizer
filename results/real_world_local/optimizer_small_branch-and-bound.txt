@@ -1,0 +1,10 @@
+{
+  "branch-and-bound": {
+    "selected_tests": [
+      "test_weighted.py::TestMultiSourceDijkstra::test_simple_paths"
+    ],
+    "total_cost": 0.000139,
+    "uncovered_functions": []
+  }
+}
+

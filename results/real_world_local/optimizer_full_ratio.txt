@@ -1,0 +1,14 @@
+{
+  "ratio": {
+    "selected_tests": [
+      "test_weighted.py::TestWeightedPath::test_all_pairs_dijkstra",
+      "test_weighted.py::TestWeightedPath::test_all_pairs_dijkstra_path",
+      "test_weighted.py::TestWeightedPath::test_all_pairs_dijkstra_path_length",
+      "test_weighted.py::TestWeightedPath::test_dijkstra",
+      "test_weighted.py::TestWeightedPath::test_negative_edge_cycle"
+    ],
+    "total_cost": 0.0017945,
+    "uncovered_functions": []
+  }
+}
+

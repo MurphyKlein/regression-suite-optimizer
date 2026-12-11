@@ -1,0 +1,4 @@
+# Dependencies for the NetworkX real-world experiment.
+-r requirements.txt
+networkx==3.6.1
+pytest==9.2.0

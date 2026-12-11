@@ -1,0 +1,8 @@
+scenario,algorithm,modified_function,baseline_executed,baseline_passed,baseline_failed,mutated_executed,mutated_passed,mutated_failed,detected_mutation
+full,full_module,multi_source_dijkstra,57,57,0,57,51,6,True
+small,small_all,multi_source_dijkstra,8,8,0,8,6,2,True
+small,greedy,multi_source_dijkstra,2,2,0,2,2,0,False
+small,absolute,multi_source_dijkstra,2,2,0,2,2,0,False
+small,ratio,multi_source_dijkstra,1,1,0,1,0,1,True
+small,brute-force,multi_source_dijkstra,1,1,0,1,0,1,True
+small,branch-and-bound,multi_source_dijkstra,1,1,0,1,0,1,True

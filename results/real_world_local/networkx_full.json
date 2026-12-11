@@ -1,0 +1,407 @@
+{
+  "changed_functions": [
+    "dijkstra_path",
+    "dijkstra_path_length",
+    "single_source_dijkstra",
+    "single_source_dijkstra_path",
+    "single_source_dijkstra_path_length",
+    "multi_source_dijkstra",
+    "multi_source_dijkstra_path",
+    "multi_source_dijkstra_path_length",
+    "dijkstra_predecessor_and_distance",
+    "bidirectional_dijkstra",
+    "all_pairs_dijkstra",
+    "all_pairs_dijkstra_path",
+    "all_pairs_dijkstra_path_length"
+  ],
+  "tests": [
+    {
+      "cost": 0.0001919,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_4_cycle"
+    },
+    {
+      "cost": 0.0002052,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_absent_source_bellman_ford"
+    },
+    {
+      "cost": 0.0001166,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_absent_source_goldberg_radzik"
+    },
+    {
+      "cost": 0.0002171,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_find_negative_cycle_longer_cycle"
+    },
+    {
+      "cost": 0.0001347,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_find_negative_cycle_no_cycle"
+    },
+    {
+      "cost": 0.0001057,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_find_negative_cycle_single_edge"
+    },
+    {
+      "cost": 0.0006477,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_multigraph"
+    },
+    {
+      "cost": 0.0018037,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_negative_cycle"
+    },
+    {
+      "cost": 0.0118356,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_negative_cycle_consistency"
+    },
+    {
+      "cost": 0.0002306,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_negative_cycle_heuristic"
+    },
+    {
+      "cost": 0.0002492,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_negative_weight"
+    },
+    {
+      "cost": 0.0001448,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_negative_weight_bf_path"
+    },
+    {
+      "cost": 0.0005037,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_not_connected"
+    },
+    {
+      "cost": 0.0003454,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_others"
+    },
+    {
+      "cost": 0.0003437,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_path_graph"
+    },
+    {
+      "cost": 0.0001443,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_single_node_graph"
+    },
+    {
+      "cost": 0.0001626,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_skip_visited_unweighted"
+    },
+    {
+      "cost": 0.000249,
+      "covers": [],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_zero_cycle"
+    },
+    {
+      "cost": 0.0001533,
+      "covers": [
+        "bidirectional_dijkstra",
+        "dijkstra_path",
+        "multi_source_dijkstra",
+        "single_source_dijkstra"
+      ],
+      "name": "test_weighted.py::TestBellmanFordAndGoldbergRadzik::test_zero_cycle_smoke"
+    },
+    {
+      "cost": 0.0001115,
+      "covers": [
+        "dijkstra_path_length"
+      ],
+      "name": "test_weighted.py::TestDijkstraPathLength::test_weight_function"
+    },
+    {
+      "cost": 0.000715,
+      "covers": [],
+      "name": "test_weighted.py::TestJohnsonAlgorithm::test_graphs"
+    },
+    {
+      "cost": 0.0001787,
+      "covers": [],
+      "name": "test_weighted.py::TestJohnsonAlgorithm::test_negative_cycle"
+    },
+    {
+      "cost": 0.0001537,
+      "covers": [],
+      "name": "test_weighted.py::TestJohnsonAlgorithm::test_negative_weights"
+    },
+    {
+      "cost": 0.0002623,
+      "covers": [],
+      "name": "test_weighted.py::TestJohnsonAlgorithm::test_partially_weighted_graph_with_negative_edges"
+    },
+    {
+      "cost": 0.0001107,
+      "covers": [],
+      "name": "test_weighted.py::TestJohnsonAlgorithm::test_single_node_graph"
+    },
+    {
+      "cost": 0.0001981,
+      "covers": [],
+      "name": "test_weighted.py::TestJohnsonAlgorithm::test_unweighted_graph"
+    },
+    {
+      "cost": 0.0001148,
+      "covers": [
+        "multi_source_dijkstra"
+      ],
+      "name": "test_weighted.py::TestMultiSourceDijkstra::test_absent_source[multi_source_dijkstra]"
+    },
+    {
+      "cost": 0.0001204,
+      "covers": [
+        "multi_source_dijkstra",
+        "multi_source_dijkstra_path"
+      ],
+      "name": "test_weighted.py::TestMultiSourceDijkstra::test_absent_source[multi_source_dijkstra_path]"
+    },
+    {
+      "cost": 0.0001182,
+      "covers": [
+        "multi_source_dijkstra_path_length"
+      ],
+      "name": "test_weighted.py::TestMultiSourceDijkstra::test_absent_source[multi_source_dijkstra_path_length]"
+    },
+    {
+      "cost": 0.0001201,
+      "covers": [
+        "multi_source_dijkstra"
+      ],
+      "name": "test_weighted.py::TestMultiSourceDijkstra::test_no_sources"
+    },
+    {
+      "cost": 8.21e-05,
+      "covers": [
+        "multi_source_dijkstra_path_length"
+      ],
+      "name": "test_weighted.py::TestMultiSourceDijkstra::test_path_length_no_sources"
+    },
+    {
+      "cost": 9.16e-05,
+      "covers": [
+        "multi_source_dijkstra",
+        "multi_source_dijkstra_path"
+      ],
+      "name": "test_weighted.py::TestMultiSourceDijkstra::test_path_no_sources"
+    },
+    {
+      "cost": 0.000139,
+      "covers": [
+        "multi_source_dijkstra",
+        "multi_source_dijkstra_path",
+        "multi_source_dijkstra_path_length"
+      ],
+      "name": "test_weighted.py::TestMultiSourceDijkstra::test_simple_paths"
+    },
+    {
+      "cost": 0.0001067,
+      "covers": [
+        "multi_source_dijkstra"
+      ],
+      "name": "test_weighted.py::TestMultiSourceDijkstra::test_two_sources"
+    },
+    {
+      "cost": 0.0001336,
+      "covers": [
+        "dijkstra_path",
+        "multi_source_dijkstra",
+        "single_source_dijkstra"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_absent_source[dijkstra_path]"
+    },
+    {
+      "cost": 0.0001193,
+      "covers": [
+        "dijkstra_path_length"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_absent_source[dijkstra_path_length]"
+    },
+    {
+      "cost": 0.0001128,
+      "covers": [
+        "dijkstra_predecessor_and_distance"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_absent_source[dijkstra_predecessor_and_distance]"
+    },
+    {
+      "cost": 0.0001262,
+      "covers": [
+        "multi_source_dijkstra",
+        "single_source_dijkstra"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_absent_source[single_source_dijkstra]"
+    },
+    {
+      "cost": 0.0001325,
+      "covers": [
+        "multi_source_dijkstra",
+        "multi_source_dijkstra_path",
+        "single_source_dijkstra_path"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_absent_source[single_source_dijkstra_path]"
+    },
+    {
+      "cost": 0.0001272,
+      "covers": [
+        "multi_source_dijkstra_path_length",
+        "single_source_dijkstra_path_length"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_absent_source[single_source_dijkstra_path_length]"
+    },
+    {
+      "cost": 0.0003078,
+      "covers": [
+        "all_pairs_dijkstra",
+        "multi_source_dijkstra",
+        "single_source_dijkstra"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_all_pairs_dijkstra"
+    },
+    {
+      "cost": 0.0003277,
+      "covers": [
+        "all_pairs_dijkstra_path",
+        "multi_source_dijkstra",
+        "multi_source_dijkstra_path",
+        "single_source_dijkstra_path"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_all_pairs_dijkstra_path"
+    },
+    {
+      "cost": 0.0002444,
+      "covers": [
+        "all_pairs_dijkstra_path_length",
+        "multi_source_dijkstra_path_length",
+        "single_source_dijkstra_path_length"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_all_pairs_dijkstra_path_length"
+    },
+    {
+      "cost": 0.0002933,
+      "covers": [
+        "bidirectional_dijkstra",
+        "dijkstra_path",
+        "multi_source_dijkstra",
+        "multi_source_dijkstra_path",
+        "single_source_dijkstra",
+        "single_source_dijkstra_path"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_bidirectional_dijkstra"
+    },
+    {
+      "cost": 0.0001051,
+      "covers": [
+        "bidirectional_dijkstra"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_bidirectional_dijkstra_multigraph"
+    },
+    {
+      "cost": 0.0001254,
+      "covers": [
+        "bidirectional_dijkstra"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_bidirectional_dijkstra_no_path"
+    },
+    {
+      "cost": 0.0005521,
+      "covers": [
+        "dijkstra_path",
+        "dijkstra_path_length",
+        "multi_source_dijkstra",
+        "multi_source_dijkstra_path",
+        "multi_source_dijkstra_path_length",
+        "single_source_dijkstra",
+        "single_source_dijkstra_path",
+        "single_source_dijkstra_path_length"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_dijkstra"
+    },
+    {
+      "cost": 9.67e-05,
+      "covers": [
+        "dijkstra_predecessor_and_distance"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_dijkstra_pred_distance_multigraph"
+    },
+    {
+      "cost": 0.0001159,
+      "covers": [
+        "dijkstra_predecessor_and_distance"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_dijkstra_predecessor1"
+    },
+    {
+      "cost": 0.0001228,
+      "covers": [
+        "dijkstra_predecessor_and_distance"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_dijkstra_predecessor2"
+    },
+    {
+      "cost": 0.0001283,
+      "covers": [
+        "dijkstra_predecessor_and_distance"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_dijkstra_predecessor3"
+    },
+    {
+      "cost": 0.0003625,
+      "covers": [
+        "bidirectional_dijkstra",
+        "dijkstra_predecessor_and_distance",
+        "multi_source_dijkstra",
+        "multi_source_dijkstra_path_length",
+        "single_source_dijkstra",
+        "single_source_dijkstra_path_length"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_negative_edge_cycle"
+    },
+    {
+      "cost": 0.0001405,
+      "covers": [],
+      "name": "test_weighted.py::TestWeightedPath::test_negative_edge_cycle_custom_weight_key"
+    },
+    {
+      "cost": 8.77e-05,
+      "covers": [],
+      "name": "test_weighted.py::TestWeightedPath::test_negative_edge_cycle_empty"
+    },
+    {
+      "cost": 0.0001144,
+      "covers": [
+        "multi_source_dijkstra_path_length",
+        "single_source_dijkstra_path_length"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_single_source_dijkstra_path_length"
+    },
+    {
+      "cost": 0.0001324,
+      "covers": [
+        "multi_source_dijkstra",
+        "single_source_dijkstra"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_weight_function"
+    },
+    {
+      "cost": 0.0006012,
+      "covers": [
+        "bidirectional_dijkstra",
+        "multi_source_dijkstra",
+        "single_source_dijkstra"
+      ],
+      "name": "test_weighted.py::TestWeightedPath::test_weight_functions"
+    }
+  ]
+}
